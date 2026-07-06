@@ -1,0 +1,6 @@
+{
+  "name": "Text to EPUB Converter",
+  "description": "Chuyển đổi file text (.txt) sang định dạng EPUB chất lượng cao, tối ưu hóa cho Kindle, hỗ trợ tạo mục lục tự động, chỉnh sửa phông chữ và định dạng văn bản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
